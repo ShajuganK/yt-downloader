@@ -1,0 +1,7 @@
+# yt-dlp does the actual YouTube work. [default] pulls in yt-dlp-ejs,
+# which YouTube now needs (together with Deno or Node >= 22 installed on the PC).
+yt-dlp[default]>=2025.11.12
+yt-dlp-ejs
+# Bundles an ffmpeg binary, used for merging video+audio and MP3 conversion
+# (only used if ffmpeg is not already on your PATH).
+imageio-ffmpeg
